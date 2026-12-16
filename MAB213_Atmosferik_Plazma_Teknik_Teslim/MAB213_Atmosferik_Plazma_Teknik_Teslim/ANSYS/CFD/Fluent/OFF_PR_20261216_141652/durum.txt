@@ -1,0 +1,17 @@
+Starting off115
+PR 1.15 | p0 gauge 15198.750000 Pa | T0 316.29599373 K
+{'name': 'off115-history', 'file_name': 'C:\\\\CFD\\\\CFD_2026R1\\\\OFF_PR_20261216_141652\\\\off115_history.out', 'frequency_of': 'iteration', 'frequency': 1, 'itr_index': '1', 'run_index': '0', 'report_defs': ['off115-mdot', 'off115-ux', 'off115-t0', 'off115-pforce'], 'print': False, 'active': True, 'write_instantaneous_values': False}
+Saved for review: off115_optimized_medium
+Starting off120
+PR 1.20 | p0 gauge 20265.000000 Pa | T0 321.38900966 K
+{'name': 'off120-history', 'file_name': 'C:\\\\CFD\\\\CFD_2026R1\\\\OFF_PR_20261216_141652\\\\off120_history.out', 'frequency_of': 'iteration', 'frequency': 1, 'itr_index': '1', 'run_index': '0', 'report_defs': ['off120-mdot', 'off120-ux', 'off120-t0', 'off120-pforce'], 'print': False, 'active': True, 'write_instantaneous_values': False}
+Saved for review: off120_optimized_medium
+Starting off125
+PR 1.25 | p0 gauge 25331.250000 Pa | T0 326.33262331 K
+{'name': 'off125-history', 'file_name': 'C:\\\\CFD\\\\CFD_2026R1\\\\OFF_PR_20261216_141652\\\\off125_history.out', 'frequency_of': 'iteration', 'frequency': 1, 'itr_index': '1', 'run_index': '0', 'report_defs': ['off125-mdot', 'off125-ux', 'off125-t0', 'off125-pforce'], 'print': False, 'active': True, 'write_instantaneous_values': False}
+Saved for review: off125_optimized_medium
+Starting off130
+PR 1.30 | p0 gauge 30397.500000 Pa | T0 331.13693986 K
+{'name': 'off130-history', 'file_name': 'C:\\\\CFD\\\\CFD_2026R1\\\\OFF_PR_20261216_141652\\\\off130_history.out', 'frequency_of': 'iteration', 'frequency': 1, 'itr_index': '1', 'run_index': '0', 'report_defs': ['off130-mdot', 'off130-ux', 'off130-t0', 'off130-pforce'], 'print': False, 'active': True, 'write_instantaneous_values': False}
+Saved for review: off130_optimized_medium
+Complete. Review all residuals, monitor histories, energy and mass balances.

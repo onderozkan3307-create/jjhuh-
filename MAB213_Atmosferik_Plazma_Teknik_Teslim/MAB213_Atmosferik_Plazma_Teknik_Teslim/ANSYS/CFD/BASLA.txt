@@ -1,0 +1,36 @@
+ANSYS FLUENT VE CFD | KİŞİ 2
+TAÜ Makine Mühendisliği • Atmosferik plazma itki projesi • 16 Aralık 2026
+
+ORTAK RAPOR İÇİN
+ANSYS_CFD_Bericht.pdf, ANSYS bölümünün üç sayfalık Almanca raporu. Ortak raporda alan sınırlıysa CFD_Kurzfassung.tex dosyasını ekle ve CFD_Quelle.bib içindeki Menter kaydını kaynakçaya al. İki metni birlikte kullanmak aynı sonuçları tekrarlayacaktır. Yazar alanında ekip adı kullanıldı. Ortak teslimde grup üyelerini kendi proje kapağınıza göre belirtin.
+ANSYS_CFD_LaTeX.zip, düzenlenebilir Rho projesi. Overleaf'e ayrı bir proje olarak yüklenebilir. Ana belge main.tex. pdfLaTeX ile iki kez derlenir. Kaynaklar numaralıdır. rede.tex sunum konuşmasının kaynağıdır.
+CFD_Vortrag.pdf, yaklaşık iki dakikalık Almanca konuşma metnini ve kullanılacak dört görseli içerir. Ortak sunumun CFD bölümünde sırasıyla Geometrie, Temperatur, Druck ve Budget görselleri kullanılabilir. F05.mp4 isteğe bağlı kısa akış gösterimidir.
+
+MATLAB'A AKTARIM
+Exchange_CSV klasöründeki dosyaları sütun adlarını değiştirmeden kullanın. Virgül ayraç, nokta ondalık işaretidir.
+• CFD_results.csv → M27. F01–F06 için basınç oranı 1,20. F01/F03 ısıtmasız, F02/F04 önceki M24 varsayımı, F05/F06 HFSS REF. Küçük çıkış 2,830 mm, büyük çıkış 7,989 mm.
+• Equal_power_sweep.csv → M28. Büyük çıkış için 13 çalışma noktası. Taramada aynı PR ve gaz ısısı için RF ve HEATER akışı ortaktır. Elektrik güçleri farklıdır. HEATER bağımsız tarama çözümü gibi sayılmamalıdır.
+• Equal_power_confirmed.csv → Son karşılaştırma. OFF, RF ve HEATER için ayrı Fluent teyitleri. Nihai tabloya bu koşuların değerlerini alın. M28_equal_power_results.csv ara değerleme sonucudur. Nachweise/M28_vs_Fluent.csv her iki sonucu yan yana verir.
+• Leistung.m, son CSV ile aynı dizinde MATLAB'dan çalıştırılabilen kısa güç hesabıdır. Sonuçlar Python ile de kontrol edildi. Nachweise/Laufindex.csv her satırı asıl Fluent dosyasıyla eşleştirir. Tüm tabloların toplamında 22 satır ve 17 farklı çözüm vardır.
+
+YORUM
+Yaklaşık 375,87 W toplam elektrik gücünde OFF 2,412 N, RF 1,823 N, HEATER 2,376 N brüt çıkış itkisi verdi. Hedeften en büyük sapma %0,175'in altında kaldı. RF'de kaynak 127,8 W tüketiyor. HFSS REF hesabına göre gaza aktarılan ısı yalnızca 7,5113 W. Aynı ısıyı %90 verimli dirençle sağlamak için 8,3459 W gerekiyor. Hız ve debi azalınca RF itkisi OFF'a göre %24,43 daha düşük çıktı. Bunlar iç nozul çıkış değerleri. Araç sürüklemesi ve uçuş giriş momentumu dahil değil.
+F05 için 3 187 895,903 W/m³ kaynağı yalnızca plasma_fluid bölgesinde kullanıldı. M24'teki 55,071576 W bir varsayımdır. HFSS sonucu olarak aktarılmamalıdır.
+
+FLUENT KAYITLARI
+Klasörü ayıkla. Fluent 2026 R1, 2D, Double Precision ile File > Read > Case & Data üzerinden ilgili .cas.h5 ve aynı adlı .dat.h5 çiftini aç. Yeniden Initialize yapma. Kaydedilmiş çözümün alanlarını görmek için tekrar hesaplatmak gerekmez.
+• Kosular — F01–F04.
+• OFF_PR — off115, off120, off125 ve off130.
+• RF_PR — F05, F06, rf110, rf115, rf125, rf130 ve OFF teyidi offcheck.
+• TEYIT — rfcheck ve heatercheck. OFF teyidi RF_PR içindedir.
+Her grupta gerçek case/data çiftleri, .out izleme geçmişi ve işlem kaydı bulunur. İzleme dosyasındaki itki yaklaşımı ile nihai yüzey integrali farklıdır. Nihai F = Momentum_N + Pressure_N. Debiler CSV'de pozitif büyüklük olarak verilir. Fluent giriş ve çıkış işaretleri farklı olabilir.
+Nachweise içindeki verification.csv, performance.csv ve monitor_200.csv üç teyide aittir. Pruefungen alt dizininde diğer grupların kontrolleri bulunur. 17 koşuda en büyük enerji dengesizliği toplam gücün %0,024'ünden düşük. Son 200 iterasyonda izlenen debi, itki yaklaşımı ve çıkış toplam sıcaklığının en büyük bağıl aralığı %0,00011'in altında. Bu kontroller ağdan bağımsızlık veya deneysel doğrulama sağlamaz.
+
+GEOMETRİ, AĞ VE GÖRSELLER
+Geometrie klasöründe iki gerçek .msh ve aynı A–H noktalarından yeniden oluşturulan, mm birimli iki düzenlenebilir DXF kesiti vardır. DXF katmanları sınırları ayırır. İç kenarlar x=10 ve 40 mm'dedir. Bunlar SpaceClaim veya Workbench'in yerel .scdoc / .wbpj dosyaları değildir. Böyle bir dosya kaynaklar arasında yoktu.
+Tüm akış çözümleri 14 400 hücreli medium ağdadır. Coarse–medium–fine ağı çalışılmadı. Ağ bağımsızlığı iddiası yoktur. Netzqualitaet.csv içindeki geometrik diklik, yüzey normali ile hücre merkezlerini ve yüz merkezini birleştiren doğruların mutlak kosinüslerinden hesaplandı. Fluent'in kendi Orthogonal Quality göstergesinden farklı olabilir. Skewness açı tabanlıdır. Wall y+ için hedef yaklaşık 1, büyük geometride yerel aşım var. Çok küçük performans farkları ihtiyatla yorumlanmalıdır.
+Abbildungen içindeki T, P, speed ve Mach altı ana koşunun ortak ölçekli alanlarını gösterir. Extrema.csv alan uç değerlerini, Wand_yplus.png ve Wand.csv duvar dağılımını gösterir. Achse_0_50.csv ve grafiği x=0–50 mm aralığındadır. HDF5 eksen yüzlerinde doğrudan değer bulunmadığından eksendeki hız ve sıcaklık, simetri varsayımıyla eksene en yakın iki noktadan r²'ye göre kestirildi. Uçlarda giriş/çıkış yüzleri, içeride hücre merkezleri kullanıldı. Achse_rekonstruiert.csv yakın hücre değerlerini de içerir. Bu profil çıkış integrali yerine kullanılmaz.
+F05.mp4 kararlı akışın parçacık gösterimidir. Zamana bağlı plazma deşarjı simülasyonu değildir. MATLAB uçuş animasyonu ve tüm grubun birleştirilmiş raporu bu CFD bölümünün dışındadır.
+
+ŞABLON
+Ders için paylaşılan Rho 2.1.1, Guillermo Jimenez ve Eduardo Gracidas, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). İki sütunlu makale düzeni korundu. Yerel derleme için yazı tipleri, paket bağımlılıkları, Almanca etiketler ve numaralı kaynakça uyarlandı.

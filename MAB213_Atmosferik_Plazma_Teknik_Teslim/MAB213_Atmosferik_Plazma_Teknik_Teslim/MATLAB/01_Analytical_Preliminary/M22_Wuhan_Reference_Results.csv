@@ -1,0 +1,10 @@
+Quantity,Value
+Mass flow [g/s],0.615
+Paper Eq. 1 temperature rise [K],903.342366757001
+Paper Eq. 2 pressure [kPa],221.192110809997
+Reported ball pressure [kPa],24
+Paper pressure ratio [%],10.8502965644267
+Ball equivalent pressure force [N],10.8573442108063
+Closed rigid gas gauge pressure [kPa],328.192110809997
+Steady flow ideal total temperature rise [K],647.170650810986
+Steady flow 60% total temperature rise [K],388.302390486591

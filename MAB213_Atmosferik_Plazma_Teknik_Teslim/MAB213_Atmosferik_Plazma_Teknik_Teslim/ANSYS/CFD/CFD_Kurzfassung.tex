@@ -1,0 +1,41 @@
+% Kurzer Einsatz im gemeinsamen Bericht. Kein separates Hauptdokument.
+% Vor der Verwendung den Eintrag menter1994 aus CFD_Quelle.bib übernehmen.
+\subsection{Strömungssimulation und Leistungsabgleich}
+In ANSYS Fluent 2026 R1 wurden zwei rotationssymmetrische Düsen mit
+Austrittsdurchmessern von 2,830 und 7,989~mm stationär berechnet.
+Das Modell verwendet Luft als ideales Gas, die Energiegleichung und das
+SST-$k$-$\omega$-Modell nach Menter~\cite{menter1994}.
+Beide mittleren Netze besitzen je 14\,400 Zellen. Die Wände sind adiabat.
+Die HFSS-Referenz liefert 7,511~W Gaswärme. Diese Leistung wird über
+das Kammervolumen von $2{,}356\cdot10^{-6}$~m$^3$ als konstante
+Wärmequelle von $3{,}188\cdot10^6$~W/m$^3$ eingebracht.
+Bei einem Druckverhältnis von 1,20 erhöht sich die statische
+Austrittstemperatur der großen Düse von 305,77 auf 306,48~K.
+Der Bruttoschub bleibt dabei mit rund 1,80~N nahezu konstant.
+
+Für den Vergleich bei gleichem elektrischem Leistungsbudget wurden die
+in MATLAB interpolierten Druckverhältnisse in Fluent nachgerechnet.
+Der Bruttoschub wurde am Austritt aus axialem Impulsstrom und Druckkraft
+bestimmt. Bei Umgebungsdruck am Auslass entfällt der Druckanteil.
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{lrrr}
+\hline
+Betrieb & $PR$ & $P_\mathrm{ges}$ (W) & $F_\mathrm{brutto}$ (N)\\
+\hline
+OFF & 1,27327 & 375,21 & 2,412\\
+RF & 1,20312 & 375,67 & 1,823\\
+HEATER & 1,26912 & 375,24 & 2,376\\
+\hline
+\end{tabular}
+\caption{Eigene Fluent-Bestätigungsläufe für die 7,989-mm-Düse.}
+\end{table}
+
+Die Abweichung vom Zielwert 375,8678~W bleibt in allen Fällen unter
+0,18\,\%. Die RF-Quelle beansprucht 127,8~W. Dem Verdichter stehen
+dadurch nur 247,87~W zur Verfügung. Massenstrom und Geschwindigkeit
+sinken, der Bruttoschub liegt 24,43\,\% unter dem OFF-Wert.
+Die Widerstandsheizung liefert bei einer angenommenen Effizienz von
+90\,\% dieselbe Wärme mit 8,346~W. Ihr Schub liegt 1,48\,\% unter OFF.
+Da nur eine Netzstufe untersucht wurde und lokale $y^+$-Werte bis 7,75
+auftreten, ist dieser kleine Unterschied mit Vorsicht zu interpretieren.

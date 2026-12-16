@@ -1,0 +1,125 @@
+﻿MAB213 — ATMOSFERİK MİKRODALGA PLAZMA İTKİ PROJESİ
+TEKNİK TESLİM | 16.12.2026
+====================================================
+
+Bu ZIP, grubun hazırladığı teknik çalışma paketinin düzenlenmiş kopyasıdır.
+Orijinal atmosferic plasma engine (2).zip arşivindeki hesaplama kaynakları
+ve sayısal veriler korunmuştur. Ortak akademik rapor ve ortak sunum henüz
+bu pakette tamamlanmış değildir. CFD ekindeki rapor yalnızca CFD bölümüdür.
+
+01. KLASÖRLER
+MATLAB/01_Analytical_Preliminary
+    M01-M25 geliştirme aşamaları, ilk teorik motor/uçak sonuçları,
+    literatür ve enerji modelleri. Buradaki uçuş verileri NİHAİ DEĞİLDİR.
+    M21 videosu eski teorik temel/optimize tasarım karşılaştırmasıdır.
+MATLAB/02_HFSS_CFD_Integration
+    M26-M29, cfdMetrics, giriş CSV'leri, doğrulanmış M28 çıkışı ve M31 v2.
+    M31 videosu ve PNG, nihai motor karşılaştırmasıdır.
+MATLAB/03_Aircraft_CFD_Final
+    M15/M16/M18/M19/M20 kodlarının CFD ile güncellenmiş kopyası,
+    nihai uçuş tabloları, durum geçmişi, MAT animasyon verisi ve videolar.
+SIMULINK
+    S01-S15 modelleri, iki son .mat sonucu ve M30 karşılaştırması.
+ANSYS/HFSS
+    H01 OFF, H02 REF, H03 LOW, referans ve REF mesh-check projeleri;
+    .aedtresults klasörleri ve dışa aktarılan ekran görüntüleri/CSV'ler.
+ANSYS/CFD
+    17 Fluent case/data çifti, izleme dosyaları, iki mesh ve DXF kesiti,
+    görseller ve doğrulama dosyaları. BASLA.txt, CFD raporu ve LaTeX
+    kaynakları bu klasördedir. Coarse-medium-fine yapılmamıştır.
+KAYNAKLAR
+    M22 için kullanıcı tarafından verilen AIP Advances 10, 099102 (2020)
+    DOI: 10.1063/5.0016674 (yanıt makalesi).
+
+02. NİHAİ SONUÇLARA HIZLI ERİŞİM
+MATLAB/02_HFSS_CFD_Integration/M28_equal_power_confirmed_results.csv
+MATLAB/02_HFSS_CFD_Integration/M31_final_engine_comparison_v2.png
+MATLAB/02_HFSS_CFD_Integration/M31_final_engine_animation_v2.mp4
+MATLAB/03_Aircraft_CFD_Final/Three_Propulsion_Systems_Comparison.csv
+MATLAB/03_Aircraft_CFD_Final/Aircraft_Mission_Summary.csv
+MATLAB/03_Aircraft_CFD_Final/M20_Three_Aircraft_Comparison.mp4
+SIMULINK/M30_S14_S15_Comparison.csv
+SIMULINK/M30_S14_S15_Comparison.png
+ANSYS/CFD/Nachweise/M28_vs_Fluent.csv
+ANSYS/CFD/Abbildungen
+ANSYS/HFSS/ssler
+
+03. YENİDEN ÇALIŞTIRMA SIRASI
+ZIP'i tamamıyla ayıklayın. MATLAB'ın Current Folder alanını belirtilen
+klasöre ayarlayın; tüm kodları tek bir çalışma dizininde çalıştırmayın.
+
+A) MATLAB/02_HFSS_CFD_Integration:
+    M26_HFSS_to_CFD
+    M27_CFD_validation
+    M28_equal_power
+    M29_update_aircraft_reference
+    M31_final_engine_animation_v2
+   M28_equal_power_results.csv interpolasyondur.
+   M28_equal_power_confirmed_results.csv nihai Fluent teyit sonuçlarıdır.
+   M31 yalnızca teyit dosyasını kullanır.
+
+B) M29 yeniden çalıştırılırsa:
+   Fixed_Geometry_Comparison_CFD_NEW.csv'nin bir KOPYASINI
+   MATLAB/03_Aircraft_CFD_Final içine Fixed_Geometry_Comparison.csv
+   adıyla koyun. (Pakette mevcut kopyanın içeriği birebir doğrulanmıştır.)
+   Current Folder'ı MATLAB/03_Aircraft_CFD_Final yapın:
+    M15_aircraft_flight_performance
+    M16_propulsion_comparison
+    M18_aircraft_flight_dynamics
+    M19_aircraft_3D_animation (isteğe bağlı tek uçak)
+    M20_three_aircraft_comparison (nihai üç uçak)
+
+C) SIMULINK:
+   S14_microwave_integrated_engine.slx ve S15_HFSS_integrated_engine.slx
+   modellerini inceleyin. M30_S14_S15_comparison aynı dizindeki kayıtlı
+   S14_reference_results.mat ve S15_HFSS_results.mat dosyalarını kullanır.
+   Bu ikisi pakette mevcuttur; grafik için yeniden model çözmeye gerek yok.
+
+D) Eski M01-M25 çalışmaları, ayrı Preliminary klasöründedir.
+   Kaynak ZIP'te Optimization_Results.csv ile eski teorik
+   Fixed_Geometry_Comparison.csv bulunmuyordu; bunlar sırasıyla M11
+   ve M13 kodlarından yeniden üretilebilir. M12'den önce M11, M14/M15
+   öncesinde M13 çalıştırılmalıdır. Eski uçak sonuçları üzerine yazılabilir;
+   nihai uçak klasöründen bağımsızdır.
+   M08/M09 eski Simulink out çalışma alanı kayıtlarına ihtiyaç duyar;
+   bu iki kaynak dosya orijinalde byte düzeyinde aynıdır ve korunmuştur.
+   M17/M21 kayıtlı MAT dosyaları ile kullanılabilir; model tekrar
+   çalıştırılacaksa MATLAB path'e SIMULINK klasörü de eklenmelidir.
+   M01 dosyasındaki çift .m uzantısı düzeltilmiştir; kod değişmedi.
+
+E) ANSYS:
+   HFSS .aedt ile aynı adlı .aedtresults klasörünü birlikte tutun.
+   Fluent'te ilgili .cas.h5 ve .dat.h5 çifti birlikte açılır.
+   Çözümleri görüntülemek için Initialize yapmayın. Yerel sürüm ve
+   lisans gereklilikleri geçerlidir. Fluente ilişkin ayrıntılar BASLA.txt.
+
+04. NİHAİ SAYISAL BULGULAR (CFD, yaklaşık 375.87 W)
+Case       Total W    Gross thrust N   Jet efficiency %
+OFF         375.21          2.412           66.43
+RF          375.67          1.823           43.56
+HEATER      375.24          2.376           65.01
+RF ve dirençli ısıtıcı eşit 7.5113 W gaz ısısı ile modellenmiştir.
+RF plazma itkisi bu koşulda OFF'a göre yaklaşık %24.43 düşmüştür.
+RF için 127.8 W kaynak elektrik girişini gaz ısı gücü ile karıştırmayın.
+
+05. SINIRLAMALAR
+HFSS öngörülen plazma malzeme özellikleri ile yapılan elektromanyetik
+çözümdür; iyonlaşma kinetiği ve deneysel doğrulama yoktur. CFD, sabit
+hacimsel enerji kaynağı ve medium mesh ile elde edilmiş brüt nozul
+itkisini raporlar; mesh bağımsızlığı gösterilmemiştir. M30 dinamik
+Simulink karşılaştırması aynı sınır koşullarında Fluent teyit tablosuyla
+özdeş değildir. M31 parçacıkları şematiktir, akış alanı çözümü değildir.
+600 kg hava aracı M15/M16/M18-M20 ölçeklenmiş, idealize edilmiş
+nokta-kütle çalışmasıdır; uçuşa elverişlilik veya gerçek batarya kütlesi
+ve uçak ağırlığı kapanışının doğrulaması değildir. Pervane karşılaştırması
+da teoriktir. Gerçek uçuş deneyi gerçekleştirilmemiştir.
+
+06. TEMİZLİK / KONTROLLER
+Yalnızca otomatik Simulink önbellekleri (slprj ve .slxc) ve 6 eski
+teorik animasyon videosu dışarıda bırakıldı. M21 teorik karşılaştırması,
+nihai M19/M20, M31 ve CFD F05 videosu tutuldu. Orijinal ZIP'i yedek olarak
+saklayın. HFSS solver sonuç dizinleri değiştirilmedi; geçici uzantılı
+dosyalar dahil bırakıldı. 00_Dosya_Envanteri.csv kaynak ve hedef eşlemesini
+ve SHA-256 değerlerini verir; 00_Cikarilan_Dosyalar.csv dışarıda bırakılan
+dosyaları listeler. MATLAB/Simulink/ANSYS çözümleri bu düzenleme sırasında
+yeniden çalıştırılmadı. Arşiv bütünlüğü ve veri eşleşmeleri kontrol edildi.
