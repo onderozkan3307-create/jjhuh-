@@ -1,0 +1,42 @@
+Starting F05
+PR 1.200000000000 | p0 gauge 20265.000000 Pa | T0 321.38900966 K
+M26 REF W/m3: 3187895.90329333
+Optimized: True | Qgas_W: 7.5113027626465 | Source_W_m3: 3187895.90329333
+{'name': 'f05-history', 'file_name': 'C:\\\\CFD\\\\CFD_2026R1\\\\RF_PR_20261216_144220\\\\F05_history.out', 'frequency_of': 'iteration', 'frequency': 1, 'itr_index': '1', 'run_index': '0', 'report_defs': ['f05-mdot', 'f05-ux', 'f05-t0', 'f05-pforce'], 'print': False, 'active': True, 'write_instantaneous_values': False}
+Saved for review: F05_optimized_medium
+Starting rf110
+PR 1.100000000000 | p0 gauge 10132.500000 Pa | T0 311.04225813 K
+M26 REF W/m3: 3187895.90329333
+Optimized: True | Qgas_W: 7.5113027626465 | Source_W_m3: 3187895.90329333
+{'name': 'rf110-history', 'file_name': 'C:\\\\CFD\\\\CFD_2026R1\\\\RF_PR_20261216_144220\\\\rf110_history.out', 'frequency_of': 'iteration', 'frequency': 1, 'itr_index': '1', 'run_index': '0', 'report_defs': ['rf110-mdot', 'rf110-ux', 'rf110-t0', 'rf110-pforce'], 'print': False, 'active': True, 'write_instantaneous_values': False}
+Saved for review: rf110_optimized_medium
+Starting rf115
+PR 1.150000000000 | p0 gauge 15198.750000 Pa | T0 316.29599373 K
+M26 REF W/m3: 3187895.90329333
+Optimized: True | Qgas_W: 7.5113027626465 | Source_W_m3: 3187895.90329333
+{'name': 'rf115-history', 'file_name': 'C:\\\\CFD\\\\CFD_2026R1\\\\RF_PR_20261216_144220\\\\rf115_history.out', 'frequency_of': 'iteration', 'frequency': 1, 'itr_index': '1', 'run_index': '0', 'report_defs': ['rf115-mdot', 'rf115-ux', 'rf115-t0', 'rf115-pforce'], 'print': False, 'active': True, 'write_instantaneous_values': False}
+Saved for review: rf115_optimized_medium
+Starting rf125
+PR 1.250000000000 | p0 gauge 25331.250000 Pa | T0 326.33262331 K
+M26 REF W/m3: 3187895.90329333
+Optimized: True | Qgas_W: 7.5113027626465 | Source_W_m3: 3187895.90329333
+{'name': 'rf125-history', 'file_name': 'C:\\\\CFD\\\\CFD_2026R1\\\\RF_PR_20261216_144220\\\\rf125_history.out', 'frequency_of': 'iteration', 'frequency': 1, 'itr_index': '1', 'run_index': '0', 'report_defs': ['rf125-mdot', 'rf125-ux', 'rf125-t0', 'rf125-pforce'], 'print': False, 'active': True, 'write_instantaneous_values': False}
+Saved for review: rf125_optimized_medium
+Starting rf130
+PR 1.300000000000 | p0 gauge 30397.500000 Pa | T0 331.13693986 K
+M26 REF W/m3: 3187895.90329333
+Optimized: True | Qgas_W: 7.5113027626465 | Source_W_m3: 3187895.90329333
+{'name': 'rf130-history', 'file_name': 'C:\\\\CFD\\\\CFD_2026R1\\\\RF_PR_20261216_144220\\\\rf130_history.out', 'frequency_of': 'iteration', 'frequency': 1, 'itr_index': '1', 'run_index': '0', 'report_defs': ['rf130-mdot', 'rf130-ux', 'rf130-t0', 'rf130-pforce'], 'print': False, 'active': True, 'write_instantaneous_values': False}
+Saved for review: rf130_optimized_medium
+Starting F06
+PR 1.200000000000 | p0 gauge 20265.000000 Pa | T0 321.38900966 K
+M26 REF W/m3: 3187895.90329333
+Optimized: False | Qgas_W: 7.5113027626465 | Source_W_m3: 3187895.90329333
+{'name': 'f06-history', 'file_name': 'C:\\\\CFD\\\\CFD_2026R1\\\\RF_PR_20261216_144220\\\\F06_history.out', 'frequency_of': 'iteration', 'frequency': 1, 'itr_index': '1', 'run_index': '0', 'report_defs': ['f06-mdot', 'f06-ux', 'f06-t0', 'f06-pforce'], 'print': False, 'active': True, 'write_instantaneous_values': False}
+Saved for review: F06_baseline_medium
+Starting offcheck
+PR 1.273274138549 | p0 gauge 27689.502088 Pa | T0 328.58570570 K
+Optimized: True | Qgas_W: 0 | Source_W_m3: 0
+{'name': 'offcheck-history', 'file_name': 'C:\\\\CFD\\\\CFD_2026R1\\\\RF_PR_20261216_144220\\\\offcheck_history.out', 'frequency_of': 'iteration', 'frequency': 1, 'itr_index': '1', 'run_index': '0', 'report_defs': ['offcheck-mdot', 'offcheck-ux', 'offcheck-t0', 'offcheck-pforce'], 'print': False, 'active': True, 'write_instantaneous_values': False}
+Saved for review: offcheck_optimized_medium
+Complete. Review all residuals, monitor histories, energy and mass balances.

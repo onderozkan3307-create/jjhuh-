@@ -1,0 +1,76 @@
+$begin 'DesignData'
+	Version=242
+	$begin 'VariableValues'
+	$end 'VariableValues'
+	$begin 'PartsInfo'
+		Part(34, true, 'GuideAir', true, 'air', 9, 35, 37, 38, 39, 36, 40, 102, 103, 104, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+		Part(62, true, 'PlasmaCore', true, 'air', 3, 65, 64, 63, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+		Part(71, true, 'QuartzSleeve', true, 'quartz_custom', 4, 74, 73, 72, 98, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+	$end 'PartsInfo'
+	$begin 'FacesInfo'
+		Face(35, 34, 0.00372902, 259.08, true, 25, 0, 75, 0, 0, 1, 4, 0.06818, -0.02159, 0.075, 0.06818, 0.02159, 0.075, -0.01818, 0.02159, 0.075, -0.01818, -0.02159, 0.075)
+		Face(36, 34, 0.00372902, 259.08, true, 25, 0, -75, -0, -0, -1, 4, 0.06818, -0.02159, -0.075, -0.01818, -0.02159, -0.075, -0.01818, 0.02159, -0.075, 0.06818, 0.02159, -0.075)
+		Face(37, 34, 0.012954, 472.72, true, 25, -21.59, 8.5705e-15, -0, -1, -0, 4, 0.06818, -0.02159, 0.075, -0.01818, -0.02159, 0.075, -0.01818, -0.02159, -0.075, 0.06818, -0.02159, -0.075)
+		Face(38, 34, 0.006477, 386.36, true, -18.18, 0, -8.5705e-15, -1, -0, -0, 4, -0.01818, -0.02159, 0.075, -0.01818, 0.02159, 0.075, -0.01818, 0.02159, -0.075, -0.01818, -0.02159, -0.075)
+		Face(39, 34, 0.012954, 472.72, true, 25, 21.59, -8.5705e-15, 0, 1, 0, 4, -0.01818, 0.02159, 0.075, 0.06818, 0.02159, 0.075, 0.06818, 0.02159, -0.075, -0.01818, 0.02159, -0.075)
+		Face(40, 34, 0.006477, 386.36, true, 68.18, 0, 8.5705e-15, 1, 0, 0, 4, 0.06818, 0.02159, -0.075, 0.06818, 0.02159, 0.075, 0.06818, -0.02159, 0.075, 0.06818, -0.02159, -0.075)
+		Face(63, 62, 0.000942478, 62.8319, false, 0, 0, 0, -10, -10, -10, 0)
+		Face(64, 62, 7.85398e-05, 31.4159, true, 10, 6.90225e-16, 2.41218e-15, -1, 6.12323e-17, 1.60812e-16, 0)
+		Face(65, 62, 7.85398e-05, 31.4159, true, 40, -6.90225e-16, -2.41218e-15, 1, -6.12323e-17, -1.60812e-16, 0)
+		Face(72, 71, 0.00113097, 75.3982, false, 0, 0, 0, -10, -10, -10, 0)
+		Face(73, 71, 3.45575e-05, 69.115, true, 10, 1.56869e-15, 2.41218e-15, -1, 6.12323e-17, 1.60812e-16, 0)
+		Face(74, 71, 3.45575e-05, 69.115, true, 40, -1.56869e-15, -2.41218e-15, 1, -6.12323e-17, -1.60812e-16, 0)
+		Face(98, 71, 0.000942478, 62.8319, false, 0, 0, 0, -10, -10, -10, 0)
+		Face(102, 34, 0.000113097, 37.6991, true, 40, 1.28728e-47, -2.41218e-15, -1, 6.12323e-17, 1.60812e-16, 0)
+		Face(103, 34, 0.000113097, 37.6991, true, 10, 1.91729e-15, 2.41218e-15, 1, -6.12323e-17, -1.60812e-16, 0)
+		Face(104, 34, 0.00113097, 75.3982, false, 0, 0, 0, -10, -10, -10, 0)
+	$end 'FacesInfo'
+	$begin 'PartAddtionalPiecesInfo'
+		$begin 'Bodies'
+		$end 'Bodies'
+		$begin 'Faces'
+		$end 'Faces'
+	$end 'PartAddtionalPiecesInfo'
+	$begin 'DesignGeometryInfo'
+		ModelUnit='mm'
+		ModelerType=2
+		MinDimensionInModelUnits=1e-06
+		MaxDimensionInModelUnits=10000
+		GlobalCSID=1
+		RegionID=-1
+		PreprocessForwardIdStart=107
+		PreprocessForwardIdEnd=107
+		PreprocessBackwardIdStart=2147483647
+		PreprocessBackwardIdEnd=2147483647
+	$end 'DesignGeometryInfo'
+	$begin 'Point3DDefinitionInfo'
+	$end 'Point3DDefinitionInfo'
+	$begin 'Plane3DDefinitionInfo'
+		Plane(-4, 'Global:XY', 1, -1, true, 6029413, 0, 0, 0, 0, 0, 1)
+		Plane(-3, 'Global:YZ', 1, -1, true, 6029413, 0, 0, 0, 1, 0, 0)
+		Plane(-2, 'Global:XZ', 1, -1, true, 0, 0, 0, 0, 0, 1, 0)
+	$end 'Plane3DDefinitionInfo'
+	$begin 'CoordinateSystemInfo'
+		CoordinateSystem(1, 'Global', -1, false, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+	$end 'CoordinateSystemInfo'
+	$begin 'ComponentDefinitionInfo'
+	$end 'ComponentDefinitionInfo'
+	$begin 'ComponentInstanceInfo'
+	$end 'ComponentInstanceInfo'
+	$begin 'GeometryEntityListOperationInfo'
+		$begin 'EntityList'
+			ID=2
+			Name='AllObjects'
+			$begin 'GeometryEntityListParameters'
+				EntityType='Object'
+				EntityList(34, 62, 71)
+			$end 'GeometryEntityListParameters'
+		$end 'EntityList'
+	$end 'GeometryEntityListOperationInfo'
+	$begin 'MaterialManager'
+		$begin 'ProjectMaterials'
+		$end 'ProjectMaterials'
+		$begin 'InternalPrivateMaterials'
+		$end 'InternalPrivateMaterials'
+	$end 'MaterialManager'
+$end 'DesignData'

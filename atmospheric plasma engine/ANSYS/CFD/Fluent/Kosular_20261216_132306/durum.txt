@@ -1,0 +1,15 @@
+Starting F01
+{'name': 'f01-history', 'file_name': 'C:\\\\CFD\\\\CFD_2026R1\\\\Kosular_20261216_132306\\\\F01_history.out', 'frequency_of': 'iteration', 'frequency': 1, 'itr_index': '1', 'run_index': '0', 'report_defs': ['f01-mdot', 'f01-ux', 'f01-t0', 'f01-pforce'], 'print': False, 'active': True, 'write_instantaneous_values': False}
+Saved for review: F01_baseline_medium
+Starting F02
+M24 W/m3: 23373102.78469597
+{'name': 'f02-history', 'file_name': 'C:\\\\CFD\\\\CFD_2026R1\\\\Kosular_20261216_132306\\\\F02_history.out', 'frequency_of': 'iteration', 'frequency': 1, 'itr_index': '1', 'run_index': '0', 'report_defs': ['f02-mdot', 'f02-ux', 'f02-t0', 'f02-pforce'], 'print': False, 'active': True, 'write_instantaneous_values': False}
+Saved for review: F02_baseline_medium
+Starting F03
+{'name': 'f03-history', 'file_name': 'C:\\\\CFD\\\\CFD_2026R1\\\\Kosular_20261216_132306\\\\F03_history.out', 'frequency_of': 'iteration', 'frequency': 1, 'itr_index': '1', 'run_index': '0', 'report_defs': ['f03-mdot', 'f03-ux', 'f03-t0', 'f03-pforce'], 'print': False, 'active': True, 'write_instantaneous_values': False}
+Saved for review: F03_optimized_medium
+Starting F04
+M24 W/m3: 23373102.78469597
+{'name': 'f04-history', 'file_name': 'C:\\\\CFD\\\\CFD_2026R1\\\\Kosular_20261216_132306\\\\F04_history.out', 'frequency_of': 'iteration', 'frequency': 1, 'itr_index': '1', 'run_index': '0', 'report_defs': ['f04-mdot', 'f04-ux', 'f04-t0', 'f04-pforce'], 'print': False, 'active': True, 'write_instantaneous_values': False}
+Saved for review: F04_optimized_medium
+Complete. Review all residuals, monitor histories, energy and mass balances.

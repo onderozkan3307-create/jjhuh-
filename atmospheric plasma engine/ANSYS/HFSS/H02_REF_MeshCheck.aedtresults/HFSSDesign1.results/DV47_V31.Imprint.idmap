@@ -1,0 +1,14 @@
+$begin 'imprintInfo'
+	FileVersion='2025R2'
+	$begin 'imprintIDMap'
+	$end 'imprintIDMap'
+	$begin 'PartsInfo'
+		Part(34, 'GuideAir', -1, 9, 35, 37, 38, 39, 36, 40, 102, 103, 104)
+		Part(62, 'PlasmaCore', -1, 3, 65, 64, 63)
+		Part(71, 'QuartzSleeve', -1, 4, 74, 73, 72, 98)
+	$end 'PartsInfo'
+	$begin 'PartAddtionalPiecesInfo'
+	$end 'PartAddtionalPiecesInfo'
+	$begin 'faceImprintInfo'
+	$end 'faceImprintInfo'
+$end 'imprintInfo'

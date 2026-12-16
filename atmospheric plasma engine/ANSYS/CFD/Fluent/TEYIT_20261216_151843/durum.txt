@@ -1,0 +1,15 @@
+Starting rfcheck
+Power accounting only | Psrc_W 127.8 | Ptarget_W 375.8678
+PR 1.203124956766 | p0 gauge 20581.636244 Pa | T0 321.70224764 K
+M26 REF W/m3: 3187895.90329333
+Optimized: True | Qgas_W: 7.5113027626465 | Source_W_m3: 3187895.90329333
+{'name': 'rfcheck-history', 'file_name': 'C:\\\\CFD\\\\CFD_2026R1\\\\TEYIT_20261216_151843\\\\rfcheck_history.out', 'frequency_of': 'iteration', 'frequency': 1, 'itr_index': '1', 'run_index': '0', 'report_defs': ['rfcheck-mdot', 'rfcheck-ux', 'rfcheck-t0', 'rfcheck-pforce'], 'print': False, 'active': True, 'write_instantaneous_values': False}
+Saved for review: rfcheck_optimized_medium
+Starting heatercheck
+Power accounting only | Psrc_W 8.3458919585 | Ptarget_W 375.8678
+PR 1.269122140666 | p0 gauge 27268.800903 Pa | T0 328.18593471 K
+M26 REF W/m3: 3187895.90329333
+Optimized: True | Qgas_W: 7.5113027626465 | Source_W_m3: 3187895.90329333
+{'name': 'heatercheck-history', 'file_name': 'C:\\\\CFD\\\\CFD_2026R1\\\\TEYIT_20261216_151843\\\\heatercheck_history.out', 'frequency_of': 'iteration', 'frequency': 1, 'itr_index': '1', 'run_index': '0', 'report_defs': ['heatercheck-mdot', 'heatercheck-ux', 'heatercheck-t0', 'heatercheck-pforce'], 'print': False, 'active': True, 'write_instantaneous_values': False}
+Saved for review: heatercheck_optimized_medium
+Complete. Review all residuals, monitor histories, energy and mass balances.
